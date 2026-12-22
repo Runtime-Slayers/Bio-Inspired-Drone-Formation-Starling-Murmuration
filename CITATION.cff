@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "BREAKTHROUGH 19: Bio-Inspired Swarm Drones"
+authors:
+  - family-names: "Boddu"
+    given-names: "Saran"
+    orcid: "https://orcid.org/0009-0006-4010-050X"
+    affiliation: "Amrita School of Artificial Intelligence, Amrita Vishwa Vidyapeetham, Coimbatore"
+  - name: "Anti"
+  - name: "SLR2 Health"
+  - name: "Runtime Slayers Research"
+  - name: "Runtime-Slayers Research"
+  - name: "B. Rajendra Reddy"
+version: "0.1.0"
+date-released: 2026-12-22
+license: MIT
+repository-code: "https://github.com/Runtime-Slayers/Bio-Inspired-Drone-Formation-Starling-Murmuration"
+keywords:
+  - "starling murmuration"
+  - "drone swarm"
+  - "boids model"
+  - "cognitive load balancing"
+  - "detrended fluctuation analysis"
+  - "hrv stress"
+  - "multifractal analysis"
